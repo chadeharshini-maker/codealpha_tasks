@@ -1,0 +1,11 @@
+09:57 PM | TARA: Welcome to TARA! I'm your personal desktop companion. Ask me about Python, SQL, Data Engineering, AI, studies or internships.
+09:58 PM | YOU: hi
+09:58 PM | TARA: Hello! Welcome to TARA. How can I help you?
+09:58 PM | YOU: bye
+09:58 PM | TARA: Goodbye! Thank you for chatting with TARA. See you again!
+09:58 PM | YOU: exit
+09:58 PM | TARA: Goodbye! Thank you for chatting with TARA. See you again!
+09:58 PM | YOU: hlo
+09:58 PM | TARA: I don't have a programmed answer for that question yet. I'm a basic rule-based chatbot, so try asking about Python, SQL, Data Engineering, AI, studies or internships.
+09:58 PM | YOU: data engineer
+09:58 PM | TARA: A Data Engineer builds systems to collect, process, transform and store large amounts of data. Important skills include Python, SQL, databases, cloud platforms and data pipelines.
